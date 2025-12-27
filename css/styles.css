@@ -1,0 +1,184 @@
+::-webkit-scrollbar {
+  width: 10px;
+  background: #eee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b8fa9;
+  border-radius: 10px;
+}
+
+@import url(https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700|Open+Sans:400,300,600);
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+  font-family: "open sans", helvetica, arial, sans;
+}
+
+body {
+  background: url(https://images.unsplash.com/photo-1617600433693-eef3435282a9?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1331&q=80) no-repeat center center fixed;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  color: aliceblue;
+  padding: 10px 80px 10px 80px;
+}
+
+.container h3 {
+  color: rgb(186, 172, 172);
+}
+
+input {
+  outline: none;
+  border: none;
+  padding: 5px;
+  margin: 5px 0;
+  background-color: aliceblue;
+}
+
+.student-details select,
+.student-details select:focus {
+  outline: none;
+  border: none;
+  padding: 5px 2px 5px 2px;
+  margin: 5px 0 5px 0;
+  background-color: aliceblue;
+}
+
+.student-details #year,
+#sem,
+#branch,
+#faculty,
+#RollNo {
+  padding: 7px;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+}
+
+#date {
+  display: block;
+  padding: 7px;
+  border-radius: 7px;
+  width: 30%;
+}
+
+.student-feedback label {
+  padding-right: 45px;
+}
+
+.student-feedback input[type="radio"] {
+  margin: 0 2px 0 2px;
+}
+
+.student-feedback textarea {
+  width: 500px;
+  height: 100px;
+  outline: none;
+  border-radius: 7px;
+  padding: 8px;
+  margin: 5px 0 5px 0;
+  background-color: aliceblue;
+}
+
+.submit-form {
+  padding-top: 20px;
+}
+
+.submit-form #submit {
+  font-size: medium;
+  font-weight: bold;
+  padding: 7px 15px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.admin-login {
+  position: relative;
+  padding-top: 20px;
+  text-align: right;
+
+}
+
+.admin-login #admin {
+  font-size: medium;
+  font-weight: bold;
+  padding: 7px 15px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.copyright-text {
+  font-size: 15px;
+  font-weight: bold;
+  padding: 20px 0;
+}
+
+
+@media screen and (max-width:768px) {
+  body {
+    padding: 0;
+  }
+
+  .main-heading {
+    font-size: 30px;
+    margin-bottom: 20px;
+  }
+
+  .container h3 {
+    font-size: 16px;
+    color: rgb(186, 172, 172);
+  }
+
+  .student-details {
+    padding: 10px;
+  }
+
+  .student-details #year,
+  #sem,
+  #branch,
+  #faculty,
+  #RollNo {
+    width: 100%;
+    border-radius: 50px;
+    margin: 15px 0;
+    padding: 7px 10px;
+  }
+
+  #date {
+    border-radius: 50px;
+    width: 100%;
+  }
+
+  .student-feedback textarea {
+    width: 100%;
+  }
+
+  .student-feedback label {
+    padding: 10px 0;
+    display: block;
+  }
+
+  .submit-form #submit {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .admin-login {
+    text-align: center;
+  }
+
+  .admin-login #admin {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 50px;
+  }
+
+  .copyright-text {
+    text-align: center;
+  }
+}
